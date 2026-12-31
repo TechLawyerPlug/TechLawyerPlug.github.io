@@ -1,2 +1,5 @@
-# TechLawyerPlug.github.io
-PrinceKen Partners &amp; Solicitors services website
+# PrinceKen Partners & Solicitors website
+
+Live at https://techlawyerplug.github.io
+
+To change the text, services or fees, edit `index.html`.
